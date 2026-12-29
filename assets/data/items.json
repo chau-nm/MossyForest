@@ -1,0 +1,210 @@
+{
+ "kiem_go": {
+  "name": "Kiếm Gỗ",
+  "slot": "weapon",
+  "rarity": "thuong",
+  "icon": "icon/kiem_go",
+  "sprite": "kiem_go",
+  "attack": 3,
+  "stack": 1
+ },
+ "kiem_sat": {
+  "name": "Kiếm Sắt",
+  "slot": "weapon",
+  "rarity": "hiem",
+  "icon": "icon/kiem_sat",
+  "sprite": "kiem_sat",
+  "attack": 8,
+  "stack": 1
+ },
+ "kiem_lua": {
+  "name": "Hỏa Kiếm",
+  "slot": "weapon",
+  "rarity": "su_thi",
+  "icon": "icon/kiem_lua",
+  "sprite": "kiem_lua",
+  "attack": 13,
+  "burn": {
+   "damage": 3,
+   "ticks": 3,
+   "interval": 0.5
+  },
+  "stack": 1
+ },
+ "non_la": {
+  "name": "Nón Lá",
+  "slot": "helmet",
+  "rarity": "thuong",
+  "icon": "icon/non_la",
+  "sprite": "non_la",
+  "hp": 10,
+  "defense": 1,
+  "stack": 1
+ },
+ "mu_sat": {
+  "name": "Mũ Sắt",
+  "slot": "helmet",
+  "rarity": "hiem",
+  "icon": "icon/mu_sat",
+  "sprite": "mu_sat",
+  "hp": 20,
+  "defense": 2,
+  "stack": 1
+ },
+ "mu_rong": {
+  "name": "Mũ Rồng",
+  "slot": "helmet",
+  "rarity": "huyen_thoai",
+  "icon": "icon/mu_rong",
+  "sprite": "mu_rong",
+  "hp": 40,
+  "defense": 4,
+  "critChance": 0.05,
+  "stack": 1
+ },
+ "giap_da": {
+  "name": "Giáp Da",
+  "slot": "armor",
+  "rarity": "thuong",
+  "icon": "icon/giap_da",
+  "sprite": "giap_da",
+  "hp": 15,
+  "defense": 2,
+  "stack": 1
+ },
+ "giap_sat": {
+  "name": "Giáp Sắt",
+  "slot": "armor",
+  "rarity": "hiem",
+  "icon": "icon/giap_sat",
+  "sprite": "giap_sat",
+  "hp": 30,
+  "defense": 4,
+  "stack": 1
+ },
+ "giap_rong": {
+  "name": "Giáp Rồng",
+  "slot": "armor",
+  "rarity": "huyen_thoai",
+  "icon": "icon/giap_rong",
+  "sprite": "giap_rong",
+  "hp": 60,
+  "defense": 7,
+  "stack": 1
+ },
+ "giay_vai": {
+  "name": "Giày Vải",
+  "slot": "boots",
+  "rarity": "thuong",
+  "icon": "icon/giay_vai",
+  "sprite": null,
+  "runSpeed": 6,
+  "stack": 1
+ },
+ "giay_sat": {
+  "name": "Giày Sắt",
+  "slot": "boots",
+  "rarity": "hiem",
+  "icon": "icon/giay_sat",
+  "sprite": null,
+  "defense": 2,
+  "runSpeed": 4,
+  "stack": 1
+ },
+ "giay_gio": {
+  "name": "Giày Gió",
+  "slot": "boots",
+  "rarity": "su_thi",
+  "icon": "icon/giay_gio",
+  "sprite": null,
+  "runSpeed": 15,
+  "dashCooldown": -0.15,
+  "stack": 1
+ },
+ "nhan_dong": {
+  "name": "Nhẫn Đồng",
+  "slot": "ring",
+  "rarity": "thuong",
+  "icon": "icon/nhan_dong",
+  "sprite": null,
+  "attack": 1,
+  "stack": 1
+ },
+ "nhan_bac": {
+  "name": "Nhẫn Bạc",
+  "slot": "ring",
+  "rarity": "hiem",
+  "icon": "icon/nhan_bac",
+  "sprite": null,
+  "mp": 20,
+  "critChance": 0.03,
+  "stack": 1
+ },
+ "nhan_mau": {
+  "name": "Nhẫn Huyết",
+  "slot": "ring",
+  "rarity": "su_thi",
+  "icon": "icon/nhan_mau",
+  "sprite": null,
+  "attack": 3,
+  "lifesteal": 0.05,
+  "stack": 1
+ },
+ "bua_go": {
+  "name": "Bùa Gỗ",
+  "slot": "amulet",
+  "rarity": "thuong",
+  "icon": "icon/bua_go",
+  "sprite": null,
+  "hp": 10,
+  "stack": 1
+ },
+ "bua_ngoc": {
+  "name": "Bùa Ngọc",
+  "slot": "amulet",
+  "rarity": "hiem",
+  "icon": "icon/bua_ngoc",
+  "sprite": null,
+  "hp": 15,
+  "mp": 15,
+  "stack": 1
+ },
+ "bua_rong": {
+  "name": "Bùa Rồng",
+  "slot": "amulet",
+  "rarity": "huyen_thoai",
+  "icon": "icon/bua_rong",
+  "sprite": null,
+  "attack": 4,
+  "hp": 30,
+  "critChance": 0.05,
+  "stack": 1
+ },
+ "thuoc_mau_nho": {
+  "name": "Thuốc Máu Nhỏ",
+  "slot": "consumable",
+  "rarity": "thuong",
+  "icon": "icon/thuoc_mau_nho",
+  "sprite": null,
+  "stack": 10,
+  "healHp": 30
+ },
+ "thuoc_mau_lon": {
+  "name": "Thuốc Máu Lớn",
+  "slot": "consumable",
+  "rarity": "hiem",
+  "icon": "icon/thuoc_mau_lon",
+  "sprite": null,
+  "stack": 10,
+  "healHp": 70
+ },
+ "thuoc_nang_luong": {
+  "name": "Thuốc Năng Lượng",
+  "slot": "consumable",
+  "rarity": "thuong",
+  "icon": "icon/thuoc_nang_luong",
+  "sprite": null,
+  "stack": 10,
+  "healMp": 30
+ }
+}

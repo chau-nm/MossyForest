@@ -1,0 +1,572 @@
+{
+ "hero/idle": {
+  "frames": 6,
+  "fps": 8,
+  "loop": true,
+  "duration": 0.75
+ },
+ "hero/run": {
+  "frames": 8,
+  "fps": 14,
+  "loop": true,
+  "duration": 0.571
+ },
+ "hero/jump": {
+  "frames": 3,
+  "fps": 12,
+  "loop": false,
+  "duration": 0.25
+ },
+ "hero/fall": {
+  "frames": 2,
+  "fps": 8,
+  "loop": true,
+  "duration": 0.25
+ },
+ "hero/land": {
+  "frames": 2,
+  "fps": 16,
+  "loop": false,
+  "duration": 0.125
+ },
+ "hero/dash": {
+  "frames": 4,
+  "fps": 20,
+  "loop": true,
+  "duration": 0.2
+ },
+ "hero/attack1": {
+  "frames": 5,
+  "fps": 18,
+  "loop": false,
+  "duration": 0.278,
+  "hitFrames": [
+   2,
+   3
+  ],
+  "hitbox": {
+   "x": 4,
+   "y": 2,
+   "w": 46,
+   "h": 44
+  }
+ },
+ "hero/attack2": {
+  "frames": 5,
+  "fps": 18,
+  "loop": false,
+  "duration": 0.278,
+  "hitFrames": [
+   2,
+   3
+  ],
+  "hitbox": {
+   "x": 4,
+   "y": 4,
+   "w": 46,
+   "h": 54
+  }
+ },
+ "hero/attack3": {
+  "frames": 6,
+  "fps": 16,
+  "loop": false,
+  "duration": 0.375,
+  "hitFrames": [
+   2,
+   3
+  ],
+  "hitbox": {
+   "x": 4,
+   "y": 8,
+   "w": 54,
+   "h": 22
+  }
+ },
+ "hero/air_attack": {
+  "frames": 4,
+  "fps": 18,
+  "loop": false,
+  "duration": 0.222,
+  "hitFrames": [
+   1,
+   2
+  ],
+  "hitbox": {
+   "x": 0,
+   "y": 0,
+   "w": 42,
+   "h": 46
+  }
+ },
+ "hero/cast": {
+  "frames": 5,
+  "fps": 14,
+  "loop": false,
+  "duration": 0.357,
+  "spawnFrame": 3
+ },
+ "hero/hurt": {
+  "frames": 2,
+  "fps": 10,
+  "loop": false,
+  "duration": 0.2
+ },
+ "hero/drink": {
+  "frames": 4,
+  "fps": 8,
+  "loop": false,
+  "duration": 0.5
+ },
+ "hero/death": {
+  "frames": 7,
+  "fps": 9,
+  "loop": false,
+  "duration": 0.778
+ },
+ "hero/victory": {
+  "frames": 6,
+  "fps": 8,
+  "loop": true,
+  "duration": 0.75
+ },
+ "slime_reu/idle": {
+  "frames": 6,
+  "fps": 8,
+  "loop": true,
+  "duration": 0.75
+ },
+ "slime_reu/walk": {
+  "frames": 6,
+  "fps": 10,
+  "loop": true,
+  "duration": 0.6
+ },
+ "slime_reu/attack": {
+  "frames": 6,
+  "fps": 10,
+  "loop": false,
+  "duration": 0.6,
+  "hitFrames": [
+   2,
+   3
+  ],
+  "hitbox": {
+   "x": -13,
+   "y": 2,
+   "w": 26,
+   "h": 26
+  }
+ },
+ "slime_reu/hurt": {
+  "frames": 2,
+  "fps": 10,
+  "loop": false,
+  "duration": 0.2
+ },
+ "slime_reu/death": {
+  "frames": 6,
+  "fps": 12,
+  "loop": false,
+  "duration": 0.5
+ },
+ "nam_doc/idle": {
+  "frames": 6,
+  "fps": 8,
+  "loop": true,
+  "duration": 0.75
+ },
+ "nam_doc/walk": {
+  "frames": 6,
+  "fps": 10,
+  "loop": true,
+  "duration": 0.6
+ },
+ "nam_doc/attack": {
+  "frames": 6,
+  "fps": 10,
+  "loop": false,
+  "duration": 0.6,
+  "spawnFrame": 3
+ },
+ "nam_doc/hurt": {
+  "frames": 2,
+  "fps": 10,
+  "loop": false,
+  "duration": 0.2
+ },
+ "nam_doc/death": {
+  "frames": 6,
+  "fps": 12,
+  "loop": false,
+  "duration": 0.5
+ },
+ "doi_than/idle": {
+  "frames": 6,
+  "fps": 8,
+  "loop": true,
+  "duration": 0.75
+ },
+ "doi_than/walk": {
+  "frames": 6,
+  "fps": 10,
+  "loop": true,
+  "duration": 0.6
+ },
+ "doi_than/attack": {
+  "frames": 6,
+  "fps": 10,
+  "loop": false,
+  "duration": 0.6,
+  "hitFrames": [
+   3,
+   4
+  ],
+  "hitbox": {
+   "x": -12,
+   "y": 10,
+   "w": 24,
+   "h": 22
+  }
+ },
+ "doi_than/hurt": {
+  "frames": 2,
+  "fps": 10,
+  "loop": false,
+  "duration": 0.2
+ },
+ "doi_than/death": {
+  "frames": 6,
+  "fps": 12,
+  "loop": false,
+  "duration": 0.5
+ },
+ "linh_xuong/idle": {
+  "frames": 6,
+  "fps": 8,
+  "loop": true,
+  "duration": 0.75
+ },
+ "linh_xuong/walk": {
+  "frames": 8,
+  "fps": 10,
+  "loop": true,
+  "duration": 0.8
+ },
+ "linh_xuong/attack": {
+  "frames": 6,
+  "fps": 10,
+  "loop": false,
+  "duration": 0.6,
+  "hitFrames": [
+   3,
+   4
+  ],
+  "hitbox": {
+   "x": 6,
+   "y": 8,
+   "w": 44,
+   "h": 14
+  }
+ },
+ "linh_xuong/hurt": {
+  "frames": 2,
+  "fps": 10,
+  "loop": false,
+  "duration": 0.2
+ },
+ "linh_xuong/death": {
+  "frames": 6,
+  "fps": 12,
+  "loop": false,
+  "duration": 0.5
+ },
+ "thach_vuong/idle": {
+  "frames": 6,
+  "fps": 8,
+  "loop": true,
+  "duration": 0.75
+ },
+ "thach_vuong/walk": {
+  "frames": 8,
+  "fps": 9,
+  "loop": true,
+  "duration": 0.889
+ },
+ "thach_vuong/slam": {
+  "frames": 10,
+  "fps": 10,
+  "loop": false,
+  "duration": 1.0,
+  "hitFrames": [
+   5,
+   6
+  ],
+  "hitbox": {
+   "x": 20,
+   "y": 0,
+   "w": 66,
+   "h": 44
+  },
+  "spawnFrame": 5
+ },
+ "thach_vuong/throw": {
+  "frames": 8,
+  "fps": 10,
+  "loop": false,
+  "duration": 0.8,
+  "spawnFrame": 5
+ },
+ "thach_vuong/roar": {
+  "frames": 8,
+  "fps": 8,
+  "loop": false,
+  "duration": 1.0
+ },
+ "thach_vuong/hurt": {
+  "frames": 2,
+  "fps": 10,
+  "loop": false,
+  "duration": 0.2
+ },
+ "thach_vuong/death": {
+  "frames": 12,
+  "fps": 9,
+  "loop": false,
+  "duration": 1.333
+ },
+ "thach_vuong_p2/idle": {
+  "frames": 6,
+  "fps": 8,
+  "loop": true,
+  "duration": 0.75
+ },
+ "thach_vuong_p2/walk": {
+  "frames": 8,
+  "fps": 9,
+  "loop": true,
+  "duration": 0.889
+ },
+ "thach_vuong_p2/slam": {
+  "frames": 10,
+  "fps": 10,
+  "loop": false,
+  "duration": 1.0,
+  "hitFrames": [
+   5,
+   6
+  ],
+  "hitbox": {
+   "x": 20,
+   "y": 0,
+   "w": 66,
+   "h": 44
+  },
+  "spawnFrame": 5
+ },
+ "thach_vuong_p2/throw": {
+  "frames": 8,
+  "fps": 10,
+  "loop": false,
+  "duration": 0.8,
+  "spawnFrame": 5
+ },
+ "thach_vuong_p2/roar": {
+  "frames": 8,
+  "fps": 8,
+  "loop": false,
+  "duration": 1.0
+ },
+ "thach_vuong_p2/hurt": {
+  "frames": 2,
+  "fps": 10,
+  "loop": false,
+  "duration": 0.2
+ },
+ "thach_vuong_p2/death": {
+  "frames": 12,
+  "fps": 9,
+  "loop": false,
+  "duration": 1.333
+ },
+ "fx/slash_1": {
+  "frames": 5,
+  "fps": 20,
+  "loop": false,
+  "duration": 0.25
+ },
+ "fx/slash_2": {
+  "frames": 5,
+  "fps": 20,
+  "loop": false,
+  "duration": 0.25
+ },
+ "fx/slash_fire": {
+  "frames": 5,
+  "fps": 20,
+  "loop": false,
+  "duration": 0.25
+ },
+ "fx/hit_spark": {
+  "frames": 5,
+  "fps": 14,
+  "loop": false,
+  "duration": 0.357
+ },
+ "fx/hit_player": {
+  "frames": 5,
+  "fps": 14,
+  "loop": false,
+  "duration": 0.357
+ },
+ "fx/poof": {
+  "frames": 6,
+  "fps": 14,
+  "loop": false,
+  "duration": 0.429
+ },
+ "fx/explosion": {
+  "frames": 8,
+  "fps": 14,
+  "loop": false,
+  "duration": 0.571
+ },
+ "fx/dust": {
+  "frames": 5,
+  "fps": 14,
+  "loop": false,
+  "duration": 0.357
+ },
+ "fx/shockwave": {
+  "frames": 6,
+  "fps": 14,
+  "loop": false,
+  "duration": 0.429
+ },
+ "fx/shockwave_p2": {
+  "frames": 6,
+  "fps": 14,
+  "loop": false,
+  "duration": 0.429
+ },
+ "fx/kiem_khi": {
+  "frames": 4,
+  "fps": 14,
+  "loop": true,
+  "duration": 0.286
+ },
+ "fx/charge": {
+  "frames": 6,
+  "fps": 14,
+  "loop": true,
+  "duration": 0.429
+ },
+ "fx/spore": {
+  "frames": 4,
+  "fps": 8,
+  "loop": true,
+  "duration": 0.5
+ },
+ "fx/spore_pop": {
+  "frames": 5,
+  "fps": 14,
+  "loop": false,
+  "duration": 0.357
+ },
+ "fx/boss_rock": {
+  "frames": 4,
+  "fps": 14,
+  "loop": true,
+  "duration": 0.286
+ },
+ "fx/boss_rock_p2": {
+  "frames": 4,
+  "fps": 14,
+  "loop": true,
+  "duration": 0.286
+ },
+ "fx/rock_break": {
+  "frames": 6,
+  "fps": 14,
+  "loop": false,
+  "duration": 0.429
+ },
+ "fx/coin": {
+  "frames": 6,
+  "fps": 10,
+  "loop": true,
+  "duration": 0.6
+ },
+ "fx/heal": {
+  "frames": 6,
+  "fps": 14,
+  "loop": false,
+  "duration": 0.429
+ },
+ "fx/equip": {
+  "frames": 6,
+  "fps": 14,
+  "loop": false,
+  "duration": 0.429
+ },
+ "fx/loot_thuong": {
+  "frames": 4,
+  "fps": 8,
+  "loop": true,
+  "duration": 0.5
+ },
+ "fx/loot_hiem": {
+  "frames": 4,
+  "fps": 8,
+  "loop": true,
+  "duration": 0.5
+ },
+ "fx/loot_su_thi": {
+  "frames": 4,
+  "fps": 8,
+  "loop": true,
+  "duration": 0.5
+ },
+ "fx/loot_huyen_thoai": {
+  "frames": 4,
+  "fps": 8,
+  "loop": true,
+  "duration": 0.5
+ },
+ "prop/chest": {
+  "frames": 4,
+  "fps": 10,
+  "loop": false,
+  "duration": 0.4
+ },
+ "prop/checkpoint_off": {
+  "frames": 1,
+  "fps": 10,
+  "loop": false,
+  "duration": 0.1
+ },
+ "prop/checkpoint_on": {
+  "frames": 6,
+  "fps": 10,
+  "loop": true,
+  "duration": 0.6
+ },
+ "prop/torch": {
+  "frames": 6,
+  "fps": 10,
+  "loop": true,
+  "duration": 0.6
+ },
+ "prop/gate": {
+  "frames": 5,
+  "fps": 10,
+  "loop": false,
+  "duration": 0.5
+ },
+ "prop/sign": {
+  "frames": 1,
+  "fps": 10,
+  "loop": false,
+  "duration": 0.1
+ }
+}

@@ -1,0 +1,111 @@
+{
+ "id": "thach_vuong",
+ "name": "Thạch Vương",
+ "hp": 900,
+ "defense": 4,
+ "contactDamage": 12,
+ "walkSpeed": 38,
+ "body": {
+  "w": 62,
+  "h": 88
+ },
+ "pivot": {
+  "x": 96,
+  "y": 8
+ },
+ "phase2At": 0.5,
+ "phase2SpeedMultiplier": 1.3,
+ "introTime": 1.6,
+ "attacks": [
+  {
+   "id": "slam",
+   "animation": "slam",
+   "damage": 25,
+   "range": [
+    0,
+    90
+   ],
+   "weight": [
+    45,
+    35
+   ],
+   "recover": [
+    1.1,
+    0.8
+   ],
+   "hitbox": {
+    "x": 20,
+    "y": 0,
+    "w": 66,
+    "h": 44
+   },
+   "spawns": "shockwave"
+  },
+  {
+   "id": "shockwave",
+   "animation": null,
+   "damage": 18,
+   "speed": [
+    150,
+    190
+   ],
+   "hitbox": {
+    "x": -14,
+    "y": 0,
+    "w": 28,
+    "h": 30
+   },
+   "note": "sinh ra từ slam, chạy sát đất; pha 2 chạy về cả hai phía"
+  },
+  {
+   "id": "throw",
+   "animation": "throw",
+   "damage": 20,
+   "range": [
+    90,
+    480
+   ],
+   "weight": [
+    40,
+    35
+   ],
+   "recover": [
+    1.0,
+    0.7
+   ],
+   "projectile": {
+    "sprite": "boss_rock",
+    "speedX": [
+     170,
+     210
+    ],
+    "speedY": 200,
+    "gravity": 520,
+    "count": [
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "id": "rockfall",
+   "animation": "roar",
+   "damage": 20,
+   "range": [
+    0,
+    480
+   ],
+   "weight": [
+    0,
+    30
+   ],
+   "recover": [
+    0,
+    1.0
+   ],
+   "count": 5,
+   "warningTime": 0.7,
+   "fallSpeed": 260
+  }
+ ]
+}

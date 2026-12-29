@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tileset version="1.10" tiledversion="1.10.2" name="rung_reu" tilewidth="16" tileheight="16" tilecount="40" columns="10">
+ <image source="tileset.png" width="160" height="64"/>
+ <tile id="0" type="ground_nw"/>
+ <tile id="1" type="ground_n"/>
+ <tile id="2" type="ground_ne"/>
+ <tile id="3" type="ground_in_a"/>
+ <tile id="4" type="ground_in_b"/>
+ <tile id="5" type="oneway_l"/>
+ <tile id="6" type="oneway_m"/>
+ <tile id="7" type="oneway_r"/>
+ <tile id="8" type="brick"/>
+ <tile id="9" type="brick_top"/>
+ <tile id="10" type="ground_w"/>
+ <tile id="11" type="ground_c"/>
+ <tile id="12" type="ground_e"/>
+ <tile id="13" type="ground_in_c"/>
+ <tile id="14" type="ground_in_d"/>
+ <tile id="15" type="spikes"/>
+ <tile id="16" type="brick_crack"/>
+ <tile id="17" type="back_wall"/>
+ <tile id="18" type="back_wall_crack"/>
+ <tile id="19" type="ground_c2"/>
+ <tile id="20" type="ground_sw"/>
+ <tile id="21" type="ground_s"/>
+ <tile id="22" type="ground_se"/>
+ <tile id="23" type="grass_a"/>
+ <tile id="24" type="grass_b"/>
+ <tile id="25" type="flower_a"/>
+ <tile id="26" type="flower_b"/>
+ <tile id="27" type="mushroom"/>
+ <tile id="28" type="pebble"/>
+ <tile id="29" type="vine_top"/>
+ <tile id="30" type="pillar_top"/>
+ <tile id="31" type="pillar_mid"/>
+ <tile id="32" type="pillar_base"/>
+ <tile id="33" type="vine_mid"/>
+ <tile id="34" type="vine_end"/>
+ <tile id="35" type="bush_a"/>
+ <tile id="36" type="bush_b"/>
+ <tile id="37" type="bush_c"/>
+ <tile id="38" type="bush_d"/>
+ <tile id="39" type="empty"/>
+</tileset>

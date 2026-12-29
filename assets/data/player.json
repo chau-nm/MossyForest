@@ -1,0 +1,52 @@
+{
+ "hp": 100,
+ "mp": 50,
+ "attack": 10,
+ "defense": 0,
+ "critChance": 0.05,
+ "critMultiplier": 1.5,
+ "mpPerHit": 3,
+ "mpRegenPerSecond": 1,
+ "runSpeed": 115,
+ "airControl": 0.85,
+ "jumpVelocity": 330,
+ "jumpCutMultiplier": 0.45,
+ "gravity": 900,
+ "maxFallSpeed": 420,
+ "coyoteTime": 0.08,
+ "jumpBuffer": 0.1,
+ "dashSpeed": 270,
+ "dashTime": 0.18,
+ "dashCooldown": 0.6,
+ "dashInvulnerable": 0.15,
+ "hurtLockTime": 0.25,
+ "hurtInvulnerable": 0.9,
+ "knockbackX": 140,
+ "knockbackY": 160,
+ "comboWindow": 0.35,
+ "comboMultipliers": [
+  1.0,
+  1.1,
+  1.6
+ ],
+ "airAttackMultiplier": 1.1,
+ "skillKiemKhi": {
+  "mpCost": 15,
+  "multiplier": 2.2,
+  "speed": 260,
+  "range": 220,
+  "pierce": true,
+  "cooldown": 0.8
+ },
+ "body": {
+  "w": 14,
+  "h": 32
+ },
+ "pivot": {
+  "x": 48,
+  "y": 8
+ },
+ "pitDamage": 20,
+ "spikeDamage": 20,
+ "respawnOnDeath": "checkpoint"
+}

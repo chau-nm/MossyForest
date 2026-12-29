@@ -1,0 +1,42 @@
+{
+ "rarities": {
+  "thuong": {
+   "name": "Thường",
+   "color": "c4cce4",
+   "weight": 60
+  },
+  "hiem": {
+   "name": "Hiếm",
+   "color": "62e0ee",
+   "weight": 28
+  },
+  "su_thi": {
+   "name": "Sử thi",
+   "color": "cf93e8",
+   "weight": 10
+  },
+  "huyen_thoai": {
+   "name": "Huyền thoại",
+   "color": "fff08a",
+   "weight": 2
+  }
+ },
+ "bagSize": 20,
+ "pityKills": 6,
+ "pityRule": "Giết 6 quái liên tiếp không rớt trang bị thì con tiếp theo chắc chắn rớt",
+ "starterItems": [
+  "kiem_go",
+  "thuoc_mau_nho",
+  "thuoc_mau_nho"
+ ],
+ "potionTable": {
+  "thuoc_mau_nho": 60,
+  "thuoc_mau_lon": 15,
+  "thuoc_nang_luong": 25
+ },
+ "bossGuaranteed": [
+  "mu_rong"
+ ],
+ "pickupRadius": 14,
+ "magnetRadius": 40
+}

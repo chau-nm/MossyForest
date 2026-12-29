@@ -1,0 +1,111 @@
+{
+ "com.badlogic.gdx.graphics.Color": {
+  "white": {
+   "hex": "ffffffff"
+  },
+  "gold": {
+   "hex": "fff08aff"
+  },
+  "gray": {
+   "hex": "8c93b5ff"
+  },
+  "red": {
+   "hex": "ff7a6bff"
+  },
+  "green": {
+   "hex": "a5d64fff"
+  },
+  "thuong": {
+   "hex": "c4cce4ff"
+  },
+  "hiem": {
+   "hex": "62e0eeff"
+  },
+  "su_thi": {
+   "hex": "cf93e8ff"
+  },
+  "huyen_thoai": {
+   "hex": "fff08aff"
+  }
+ },
+ "com.badlogic.gdx.graphics.g2d.BitmapFont": {
+  "font8": {
+   "file": "font8.fnt"
+  },
+  "font16": {
+   "file": "font16.fnt"
+  }
+ },
+ "com.badlogic.gdx.scenes.scene2d.ui.Label$LabelStyle": {
+  "default": {
+   "font": "font8",
+   "fontColor": "white"
+  },
+  "title": {
+   "font": "font16",
+   "fontColor": "gold"
+  },
+  "gray": {
+   "font": "font8",
+   "fontColor": "gray"
+  },
+  "gold": {
+   "font": "font8",
+   "fontColor": "gold"
+  }
+ },
+ "com.badlogic.gdx.scenes.scene2d.ui.TextButton$TextButtonStyle": {
+  "default": {
+   "up": "button_up",
+   "over": "button_over",
+   "down": "button_down",
+   "disabled": "button_disabled",
+   "font": "font8",
+   "fontColor": "white"
+  },
+  "red": {
+   "up": "button_red_up",
+   "down": "button_red_down",
+   "font": "font8",
+   "fontColor": "white"
+  }
+ },
+ "com.badlogic.gdx.scenes.scene2d.ui.Button$ButtonStyle": {
+  "slot_empty": {
+   "up": "slot_empty"
+  },
+  "slot_thuong": {
+   "up": "slot_thuong"
+  },
+  "slot_hiem": {
+   "up": "slot_hiem"
+  },
+  "slot_su_thi": {
+   "up": "slot_su_thi"
+  },
+  "slot_huyen_thoai": {
+   "up": "slot_huyen_thoai"
+  }
+ },
+ "com.badlogic.gdx.scenes.scene2d.ui.Window$WindowStyle": {
+  "default": {
+   "background": "panel",
+   "titleFont": "font8",
+   "titleFontColor": "gold"
+  }
+ },
+ "com.badlogic.gdx.scenes.scene2d.ui.ProgressBar$ProgressBarStyle": {
+  "hp": {
+   "background": "bar_bg",
+   "knobBefore": "bar_hp"
+  },
+  "mp": {
+   "background": "bar_bg",
+   "knobBefore": "bar_mp"
+  },
+  "boss": {
+   "background": "boss_frame",
+   "knobBefore": "bar_boss"
+  }
+ }
+}
