@@ -1,33 +1,33 @@
-# Rừng Rêu - bộ asset luyện libGDX
+# Mossy Forest - libGDX practice asset pack
 
-Chép toàn bộ nội dung trong `assets/` vào thư mục `assets/` của project libGDX. Các thư mục còn lại không cần đưa vào game.
+Copy everything in `assets/` into the `assets/` folder of your libGDX project. The other folders do not need to go into the game.
 
-| Thư mục | Nội dung |
+| Folder | Contents |
 | --- | --- |
-| `assets/atlas/` | 4 atlas: `hero`, `enemies` (quái + boss), `fx` (hiệu ứng + vật thể), `ui` (khung, nút, icon) |
-| `assets/maps/` | `level1.tmx`, `tileset.tsx`, `tileset.png` (ô 16x16) - mở được bằng Tiled |
-| `assets/bg/` | 4 lớp nền parallax 480x270 lặp ngang, 1 nền phòng boss |
-| `assets/ui/` | `skin.json` cho Scene2D, `font8` và `font16` có đủ dấu tiếng Việt |
-| `assets/sfx/` | 25 âm thanh WAV |
-| `assets/data/` | số liệu nhân vật, quái, boss, vật phẩm, rớt đồ, animation |
-| `sheets/` | mỗi animation là một dải ngang, để tập `TextureRegion.split` |
-| `raw/` | từng frame rời, để tập TexturePacker hoặc sửa hình |
-| `preview/` | GIF từng animation, hình mẫu màn chơi, bản đồ toàn màn |
+| `assets/atlas/` | 4 atlases: `hero`, `enemies` (enemies + boss), `fx` (effects + objects), `ui` (panels, buttons, icons) |
+| `assets/maps/` | `level1.tmx`, `tileset.tsx`, `tileset.png` (16x16 tiles) - can be opened in Tiled |
+| `assets/bg/` | 4 horizontally repeating 480x270 parallax background layers, 1 boss room background |
+| `assets/ui/` | `skin.json` for Scene2D, `font8` and `font16` with full Vietnamese diacritics |
+| `assets/sfx/` | 25 WAV sound effects |
+| `assets/data/` | data for the player, enemies, boss, items, loot and animations |
+| `sheets/` | each animation as a horizontal strip, for practising `TextureRegion.split` |
+| `raw/` | individual frames, for practising with TexturePacker or editing the art |
+| `preview/` | a GIF of each animation, gameplay mockups, a map of the whole level |
 
-Đề bài: `ASSIGNMENT.pdf` để đọc, `ASSIGNMENT.md` để đặt trong repo và tích từng việc. Hình `preview/cac_lop_trang_bi.png` cho thấy các lớp người, giáp, mũ, kiếm tách rời.
+The assignment: `ASSIGNMENT.pdf` is for reading, `ASSIGNMENT.md` is for keeping in the repo and ticking off tasks. The image `preview/cac_lop_trang_bi.png` shows the separate body, armor, helmet and sword layers.
 
-## Quy ước
+## Conventions
 
-- Mọi sprite đều quay mặt sang PHẢI. Muốn quay trái thì lật ngang.
-- Điểm neo (chân nhân vật), tính từ góc dưới trái của frame gốc:
-  - hero: frame 96x88, neo (48, 8)
-  - quái: frame 80x64, neo (40, 8). Dơi cũng dùng neo này, thân nằm cao hơn điểm neo khoảng 26 px
-  - boss: frame 208x160, neo (96, 8)
-- Hitbox trong `animations.json` tính từ điểm neo khi quay phải: `x, y` là góc dưới trái, `w, h` là kích thước.
-- Tên region: `body/run`, `giap_sat/run`, `kiem_lua/attack1`, `slime_reu/walk`, `thach_vuong_p2/slam`, `icon/kiem_go`...
-- Thứ tự vẽ nhân vật: body -> giáp -> mũ -> vũ khí, cùng một chỉ số frame.
-- Atlas đã cắt viền trong suốt, nên khi vẽ phải cộng `offsetX`, `offsetY`.
+- Every sprite faces RIGHT. To face left, flip it horizontally.
+- Pivot (the character's feet), measured from the bottom-left corner of the original frame:
+  - hero: 96x88 frame, pivot (48, 8)
+  - enemies: 80x64 frame, pivot (40, 8). The bat uses this pivot too; its body sits about 26 px above the pivot
+  - boss: 208x160 frame, pivot (96, 8)
+- Hitboxes in `animations.json` are measured from the pivot when facing right: `x, y` is the bottom-left corner, `w, h` is the size.
+- Region names: `body/run`, `giap_sat/run`, `kiem_lua/attack1`, `slime_reu/walk`, `thach_vuong_p2/slam`, `icon/kiem_go`...
+- Character draw order: body -> armor -> helmet -> weapon, all with the same frame index.
+- The atlas has transparent borders trimmed, so add `offsetX` and `offsetY` when drawing.
 
-## Bản quyền
+## License
 
-Hình, âm thanh và font được tạo riêng cho bài tập này. Bạn dùng, sửa và phát hành thoải mái, kể cả thương mại.
+The art, sounds and fonts were made specifically for this assignment. You are free to use, modify and distribute them, including commercially.
