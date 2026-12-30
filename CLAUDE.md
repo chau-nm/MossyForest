@@ -9,7 +9,7 @@ At the start of a new session: read "Learning progress" below, then continue fro
 Every milestone follows this order:
 
 1. Say up front what needs to be learned.
-2. Teach the foundations first (game concepts, design patterns, why the code is structured that way), then each concept and algorithm in small steps. End with a few check questions.
+2. Teach that lesson's own foundations first, thoroughly (game concepts, design patterns, why the code is structured that way): the problem, the idea, a small code example, where it appears in this game, common mistakes, then check questions. Only after that, teach the lesson's concepts and algorithms in small steps, with their own check questions.
 3. The user answers; Claude corrects each answer. The user may ask for the answers or skip ahead.
 4. Once the user has learned the concepts, give the algorithm: pseudocode, a table of the libGDX calls needed, and a self-check list based on the assignment's "Done when" line.
 5. **The user writes the code.**
@@ -26,6 +26,8 @@ Rules:
 - When the user doubts a claim about libGDX, check it against the exact version in use before answering.
 
 ## Foundations per milestone
+
+Lesson N covers milestone N − 1 (lesson 2 = milestone 1). Each lesson has its own foundations; they are not one block for the whole game.
 
 The user wants general game-programming knowledge, not only the steps to finish the assignment. Teach these with the milestone that needs them, always as problem first, then pattern, then where it appears in this game.
 
@@ -72,7 +74,7 @@ Last updated: 2026-12-30
 
 ### Next step
 
-Milestone 1 theory is taught in three parts: foundations (update vs render, Flyweight, data-driven design, composition), 2A (sprite sheets, picking a frame), 2B (atlas offsets, pivot, flipping). Foundations and 2A were sent in chat but **not answered yet**; 2B comes next. Give the algorithm only after all three.
+Milestone 1 theory is taught in three parts: foundations (update vs render, Flyweight, data-driven design, composition), 2A (sprite sheets, picking a frame), 2B (atlas offsets, pivot, flipping). Foundations are **done** (questions answered and corrected). 2A was sent in chat but its questions are **not answered yet**; 2B comes next. Give the algorithm only after all three.
 
 Lesson 2 content:
 
