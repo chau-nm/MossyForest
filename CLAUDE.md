@@ -9,7 +9,7 @@ At the start of a new session: read "Learning progress" below, then continue fro
 Every milestone follows this order:
 
 1. Say up front what needs to be learned.
-2. Teach each concept and algorithm in small steps. End with a few check questions.
+2. Teach the foundations first (game concepts, design patterns, why the code is structured that way), then each concept and algorithm in small steps. End with a few check questions.
 3. The user answers; Claude corrects each answer. The user may ask for the answers or skip ahead.
 4. Once the user has learned the concepts, give the algorithm: pseudocode, a table of the libGDX calls needed, and a self-check list based on the assignment's "Done when" line.
 5. **The user writes the code.**
@@ -24,6 +24,23 @@ Rules:
 - Use examples with concrete numbers taken from the project's real assets and data.
 - Do not give the algorithm before the concepts have been taught. Do not write the solution into the project unless asked; when the user asks about a specific call, give a short snippet for that call.
 - When the user doubts a claim about libGDX, check it against the exact version in use before answering.
+
+## Foundations per milestone
+
+The user wants general game-programming knowledge, not only the steps to finish the assignment. Teach these with the milestone that needs them, always as problem first, then pattern, then where it appears in this game.
+
+| Milestone | Foundations |
+|---|---|
+| 1 | Update vs render, definition vs state (Flyweight), data-driven design, composition over inheritance |
+| 2 | World space vs screen space, tilemaps, parallax depth |
+| 3 | Euler integration, fixed timestep, AABB collision, game feel (coyote time, jump buffer) |
+| 4 | State pattern and FSM, Command (input to action), hitbox vs hurtbox, hit stop |
+| 5 | Enemy AI with FSM, Factory, inheritance vs composition, telegraphs |
+| 6 | Weighted random, bad-luck protection, dependency injection of `Random` for tests |
+| 7 | Separating model and view, Observer, invariants (never lose or duplicate an item) |
+| 8 | Object Pool, garbage collection, cooldowns |
+| 9 | Phased boss FSM, difficulty and fairness |
+| 10-11 | Serialization, resource ownership, playtesting |
 
 ## Project facts
 
@@ -55,7 +72,7 @@ Last updated: 2026-12-30
 
 ### Next step
 
-Lesson 2 (theory for Milestone 1) was written and sent in chat, but the user has **not studied it yet**. In a new session, teach it again, wait for answers to the check questions, and only then give the algorithm.
+Milestone 1 theory is taught in three parts: foundations (update vs render, Flyweight, data-driven design, composition), 2A (sprite sheets, picking a frame), 2B (atlas offsets, pivot, flipping). Foundations and 2A were sent in chat but **not answered yet**; 2B comes next. Give the algorithm only after all three.
 
 Lesson 2 content:
 
