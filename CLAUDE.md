@@ -55,12 +55,12 @@ The user wants general game-programming knowledge, not only the steps to finish 
 
 ## Learning progress
 
-Last updated: 2026-12-30
+Last updated: 2026-12-31
 
 | Milestone | Topic | Status |
 |---|---|---|
 | 0 | Sky background, viewport | Code done and reviewed |
-| 1 | Sprites, animation | **Learning the theory** |
+| 1 | Sprites, animation | **Coding, step 3 of 4** |
 | 2 | Map, camera | Not started |
 | 3 | Movement, collision | Not started |
 | 4 | Combat | Not started |
@@ -74,9 +74,16 @@ Last updated: 2026-12-30
 
 ### Next step
 
-Milestone 1 theory is taught in three parts: foundations (update vs render, Flyweight, data-driven design, composition), 2A (sprite sheets, picking a frame), 2B (atlas offsets, pivot, flipping). Foundations are **done** (questions answered and corrected). 2A was sent in chat but its questions are **not answered yet**; 2B comes next. Give the algorithm only after all three.
+Milestone 1 theory is done. The user is coding it in four small steps, each runnable on its own:
 
-Lesson 2 content:
+1. Run in place from `assets/practice/run.png` with `TextureRegion.split`: **done and reviewed**.
+2. Switch to `hero.atlas`, write `drawPivot`, draw a red cross at the feet: **done and reviewed**. `assets/practice/` can be deleted.
+3. Write `Animator` (`play`, `restart`, `update`, frame index, finished) and read FPS and loop mode from `animations.json`. 3a: `AnimDef` and `Animator` with hard-coded numbers, **algorithm given, user is coding**. 3b: read the JSON. `Animator` returns only a frame index, so body, armor, helmet and weapon can share it later.
+4. Number keys cycle through the 15 animations, arrow keys flip the direction.
+
+The pivot and offset idea was hard for the user. What worked: a sheet of paper held by its left edge, "− pivot, + offset", small examples with one idea at a time, and annotated pictures made from the real sprites (yellow box = original 96 × 88 cell, blue box = trimmed atlas image).
+
+Lesson 2 content, for reference:
 
 1. Sprite sheets and `TextureRegion.split(96, 88)`; example: `docs/sheets/hero/body/run.png` has 8 frames.
 2. Picking a frame: the integer part of `stateTime × fps`; use `%` when looping, `min` when not. Reset `stateTime = 0` when the action changes. FPS comes from `assets/data/animations.json`.
@@ -84,18 +91,14 @@ Lesson 2 content:
 4. The pivot is at the feet, (48, 8) for the hero: left = x − pivotX + offsetX, bottom = y − pivotY + offsetY.
 5. Facing left: new offsetX = original width − offsetX − trimmed width; new pivotX = original width − pivotX.
 
-Lesson 2 check questions:
-
-1. `attack1` has 5 frames at 18 FPS and does not loop: which frame is shown at `stateTime = 0.15`, and at `stateTime = 1`?
-2. Why reset `stateTime = 0` when changing from `run` to `attack1`?
-3. `idle` frame 0 has `offsets:35,8,96,88`, the feet are at (100, 50), facing right: what are left and bottom?
-4. What do you see on screen if you forget to add `offsetX`?
-
 ### Learned so far
 
 - **Milestone 0:** game loop, `delta`, `Screen` life cycle, `Texture`, `SpriteBatch`, camera and viewport, `Nearest` filter, `dispose()`.
 - Points the user got stuck on, worth recalling when they come up again:
   - Leaving out `true` in `viewport.update(w, h, true)` pushes the image to the top right, because the camera sits at (0, 0).
   - `Game.dispose()` only calls `screen.hide()`, not `screen.dispose()`.
+  - `(int) stateTime * 14` truncates before multiplying; it must be `(int) (stateTime * 14)`.
+  - `SpriteBatch` and `ShapeRenderer` must not be open at the same time: end one before beginning the other.
+  - The last frame index is the frame count − 1.
   - Working out `scale` and the black bars of `FitViewport`; telling camera and viewport apart.
 - Optional suggestion not done yet: use `WORLD_WIDTH` and `WORLD_HEIGHT` constants instead of repeating 480 and 270 in `FirstScreen`.
