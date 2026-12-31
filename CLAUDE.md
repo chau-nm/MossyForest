@@ -60,7 +60,7 @@ Last updated: 2026-12-31
 | Milestone | Topic | Status |
 |---|---|---|
 | 0 | Sky background, viewport | Code done and reviewed |
-| 1 | Sprites, animation | **Coding, step 3 of 4** |
+| 1 | Sprites, animation | **Coding, step 4 of 4** |
 | 2 | Map, camera | Not started |
 | 3 | Movement, collision | Not started |
 | 4 | Combat | Not started |
@@ -78,8 +78,8 @@ Milestone 1 theory is done. The user is coding it in four small steps, each runn
 
 1. Run in place from `assets/practice/run.png` with `TextureRegion.split`: **done and reviewed**.
 2. Switch to `hero.atlas`, write `drawPivot`, draw a red cross at the feet: **done and reviewed**. `assets/practice/` can be deleted.
-3. Write `Animator` (`play`, `restart`, `update`, frame index, finished) and read FPS and loop mode from `animations.json`. 3a: `AnimDef` and `Animator` with hard-coded numbers, **algorithm given, user is coding**. 3b: read the JSON. `Animator` returns only a frame index, so body, armor, helmet and weapon can share it later.
-4. Number keys cycle through the 15 animations, arrow keys flip the direction.
+3. Write `Animator` (`play`, `restart`, `update`, frame index, finished) and read FPS and loop mode from `animations.json`. 3a: `AnimDef` and `Animator` with hard-coded numbers, **done and reviewed**. 3b: `AnimLibrary` (a singleton, the user's choice; compare with passing it in at milestone 6) reads the JSON into a `Map<String, AnimDef>`, **done and reviewed**. `Animator` returns only a frame index, so body, armor, helmet and weapon can share it later.
+4. Number keys cycle through the 15 animations, arrow keys flip the direction: **algorithm given, user is coding**. This is the last step of milestone 1.
 
 The pivot and offset idea was hard for the user. What worked: a sheet of paper held by its left edge, "− pivot, + offset", small examples with one idea at a time, and annotated pictures made from the real sprites (yellow box = original 96 × 88 cell, blue box = trimmed atlas image).
 
@@ -99,6 +99,9 @@ Lesson 2 content, for reference:
   - `Game.dispose()` only calls `screen.hide()`, not `screen.dispose()`.
   - `(int) stateTime * 14` truncates before multiplying; it must be `(int) (stateTime * 14)`.
   - `SpriteBatch` and `ShapeRenderer` must not be open at the same time: end one before beginning the other.
+  - `equals` on a record compares values, so `attack1` and `attack2` (both 5, 18, false) look the same; `Animator.play` uses `!=` on the shared `AnimDef` instead.
+  - Dividing two `int`s drops the fraction (5 / 18 = 0); cast one to `float`.
+  - `Optional.of(null)` throws; use `Optional.ofNullable`.
   - The last frame index is the frame count − 1.
   - Working out `scale` and the black bars of `FitViewport`; telling camera and viewport apart.
 - Optional suggestion not done yet: use `WORLD_WIDTH` and `WORLD_HEIGHT` constants instead of repeating 480 and 270 in `FirstScreen`.
