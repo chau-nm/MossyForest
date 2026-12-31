@@ -10,19 +10,20 @@ import com.badlogic.gdx.utils.Array;
 import com.badlogic.gdx.utils.ScreenUtils;
 import com.badlogic.gdx.utils.viewport.FitViewport;
 import com.badlogic.gdx.utils.viewport.Viewport;
+import dev.chaunm.data.AnimLibrary;
+import dev.chaunm.render.Animator;
 
 /** First screen of the application. Displayed after the application is created. */
 public class FirstScreen implements Screen {
-
     private SpriteBatch batch;
     private Texture skyTexture;
     private Viewport viewport;
     private ShapeRenderer shapes;
 
-    private float stateTime;
-
     private TextureAtlas heroAtlas;
     private Array<TextureAtlas.AtlasRegion> runRegions;
+
+    private Animator heroAnimator;
 
     @Override
     public void show() {
@@ -30,12 +31,14 @@ public class FirstScreen implements Screen {
         shapes = new ShapeRenderer();
         viewport = new FitViewport(480, 270);
 
-
         skyTexture = new Texture("bg/bg_1_sky.png");
         skyTexture.setFilter(Texture.TextureFilter.Nearest, Texture.TextureFilter.Nearest);
 
         heroAtlas = new TextureAtlas("atlas/hero.atlas");
         runRegions = heroAtlas.findRegions("body/run");
+
+        heroAnimator = new Animator();
+        heroAnimator.play(AnimLibrary.getInstance().get("hero/run"));
     }
 
     @Override
@@ -45,7 +48,7 @@ public class FirstScreen implements Screen {
     }
 
     private void update(float delta) {
-        stateTime += delta;
+        heroAnimator.update(delta);
     }
 
     private void draw() {
@@ -67,9 +70,7 @@ public class FirstScreen implements Screen {
     }
 
     private void drawHero() {
-        int index = (int) (stateTime * 14);
-        index = index % runRegions.size;
-        drawPivot(runRegions.get(index), 240f, 50f, 48f, 8f, false);
+        drawPivot(runRegions.get(heroAnimator.getFrameIndex()), 240f, 50f, 48f, 8f, true);
     }
 
     private void drawPivot(TextureAtlas.AtlasRegion region, float x, float y, float pivotX, float pivotY, boolean faceLeft) {
